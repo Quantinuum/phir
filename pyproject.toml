@@ -57,3 +57,7 @@ pythonpath = ["."]
 
 [tool.setuptools_scm]
 version_scheme = "python-simplified-semver"
+
+[tool.uv]
+# Sphinx 9.1 caps docutils below the security fix; remove when Python 3.12 support can use a compatible Sphinx release.
+override-dependencies = ["docutils>=0.23.1"]
