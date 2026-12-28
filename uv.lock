@@ -3,7 +3,7 @@ revision = 5
 requires-python = ">=3.12"
 
 [manifest]
-overrides = [{ name = "docutils", specifier = ">=0.23.1" }]
+overrides = [{ name = "docutils", specifier = ">=0.23.1,<0.24" }]
 
 [[package]]
 name = "accessible-pygments"
